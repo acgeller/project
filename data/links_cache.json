@@ -1,0 +1,608 @@
+{
+  "campuswest": {
+    "https://campuswestsyracuse.com/syracuse/campus-west/floorplans/1x1-688502/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.campuswestsyracuse.com/syracuse/campus-west/floorplans/1x1-688502/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2/"
+    },
+    "https://campuswestsyracuse.com/syracuse/campus-west/floorplans/2x2-688503/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.campuswestsyracuse.com/syracuse/campus-west/floorplans/2x2-688503/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2/"
+    },
+    "https://campuswestsyracuse.com/syracuse/campus-west/floorplans/4x4-688501/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.campuswestsyracuse.com/syracuse/campus-west/floorplans/4x4-688501/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2/"
+    },
+    "https://campuswestsyracuse.com/syracuse/campus-west/floorplans/studio-688504/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.campuswestsyracuse.com/syracuse/campus-west/floorplans/studio-688504/fp_name/occupancy_type/student/lease_start_window[id]/9900/lease_term[id]/8181/space_configuration_id/2/"
+    }
+  },
+  "opr": {
+    "https://oprdevelopers.com/listings/detail/17ee092c-528e-4044-92ef-7a1bd069e6a9": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/17ee092c-528e-4044-92ef-7a1bd069e6a9"
+    },
+    "https://oprdevelopers.com/listings/detail/24ab8786-9ddb-49c4-8267-2ca47f1da514": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/24ab8786-9ddb-49c4-8267-2ca47f1da514"
+    },
+    "https://oprdevelopers.com/listings/detail/2e516f1c-2aed-406c-a059-3673ae497b5d": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/2e516f1c-2aed-406c-a059-3673ae497b5d"
+    },
+    "https://oprdevelopers.com/listings/detail/399d2197-b7e3-4f41-b9d1-6c3596d0ddaa": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/399d2197-b7e3-4f41-b9d1-6c3596d0ddaa"
+    },
+    "https://oprdevelopers.com/listings/detail/3a32afa5-e0c8-442a-bd7d-42934f62c3a1": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/3a32afa5-e0c8-442a-bd7d-42934f62c3a1"
+    },
+    "https://oprdevelopers.com/listings/detail/3ca40933-acf0-4e1b-b410-d90b1e0938c1": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/3ca40933-acf0-4e1b-b410-d90b1e0938c1"
+    },
+    "https://oprdevelopers.com/listings/detail/3f8ec5c5-e7a7-436c-8cc9-34d656c38706": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/3f8ec5c5-e7a7-436c-8cc9-34d656c38706"
+    },
+    "https://oprdevelopers.com/listings/detail/43592401-3fdc-4176-a59e-6a8368cc0c28": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/43592401-3fdc-4176-a59e-6a8368cc0c28"
+    },
+    "https://oprdevelopers.com/listings/detail/4de5f551-423b-44a9-b811-f8058f36eaa0": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/4de5f551-423b-44a9-b811-f8058f36eaa0"
+    },
+    "https://oprdevelopers.com/listings/detail/50493b4e-df4e-4ab2-9f2b-00edaa388f38": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/50493b4e-df4e-4ab2-9f2b-00edaa388f38"
+    },
+    "https://oprdevelopers.com/listings/detail/51846e77-a970-4d6c-ab95-247a7dfb7a12": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/51846e77-a970-4d6c-ab95-247a7dfb7a12"
+    },
+    "https://oprdevelopers.com/listings/detail/576a79f3-2ef1-41bd-a7c2-8d67392e4459": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/576a79f3-2ef1-41bd-a7c2-8d67392e4459"
+    },
+    "https://oprdevelopers.com/listings/detail/79a29dec-438d-41e9-b0df-8fd1ff78956f": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/79a29dec-438d-41e9-b0df-8fd1ff78956f"
+    },
+    "https://oprdevelopers.com/listings/detail/871a87bf-f002-4f8a-ab81-915196a72aec": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/871a87bf-f002-4f8a-ab81-915196a72aec"
+    },
+    "https://oprdevelopers.com/listings/detail/8db871e3-7d5e-44ad-ac27-31ebbe8e499e": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/8db871e3-7d5e-44ad-ac27-31ebbe8e499e"
+    },
+    "https://oprdevelopers.com/listings/detail/962f7d07-05d2-4fe2-8c89-72ac074c005a": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/962f7d07-05d2-4fe2-8c89-72ac074c005a"
+    },
+    "https://oprdevelopers.com/listings/detail/a0945a8c-8098-4756-9118-a5d8f2f58a9d": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/a0945a8c-8098-4756-9118-a5d8f2f58a9d"
+    },
+    "https://oprdevelopers.com/listings/detail/b715efbf-1b0b-4ec3-adb7-ee49c2d2e204": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/b715efbf-1b0b-4ec3-adb7-ee49c2d2e204"
+    },
+    "https://oprdevelopers.com/listings/detail/bf7a5129-2a09-477f-b09c-7023641da63a": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/bf7a5129-2a09-477f-b09c-7023641da63a"
+    },
+    "https://oprdevelopers.com/listings/detail/cf83f1e6-1527-4e14-b75f-6fa7def393f8": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/cf83f1e6-1527-4e14-b75f-6fa7def393f8"
+    },
+    "https://oprdevelopers.com/listings/detail/d542d25f-bb1c-4221-987c-e5aba248a0bc": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/d542d25f-bb1c-4221-987c-e5aba248a0bc"
+    },
+    "https://oprdevelopers.com/listings/detail/d6841e89-c90f-48af-a150-deeb9cfbcbd5": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/d6841e89-c90f-48af-a150-deeb9cfbcbd5"
+    },
+    "https://oprdevelopers.com/listings/detail/e1ae27df-b116-4ae6-90aa-80282234adce": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/e1ae27df-b116-4ae6-90aa-80282234adce"
+    },
+    "https://oprdevelopers.com/listings/detail/fe15224f-cccc-4153-92d3-56a656cdd3a8": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.oprdevelopers.com/listings/detail/fe15224f-cccc-4153-92d3-56a656cdd3a8"
+    }
+  },
+  "rentfromben": {
+    "https://rentfromben.com/514-euclid-3": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://rentfromben.com/514-euclid-3/"
+    },
+    "https://rentfromben.com/615-euclid": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://rentfromben.com/615-euclid/"
+    },
+    "https://rentfromben.com/812-ackerman": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://rentfromben.com/812-ackerman/"
+    },
+    "https://rentfromben.com/841-ackerman": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://rentfromben.com/841-ackerman/"
+    },
+    "https://rentfromben.com/849-ostrom-3": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://rentfromben.com/849-ostrom-3/"
+    },
+    "https://rentfromben.com/858-livingston-2-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://rentfromben.com/858-livingston-2-2/"
+    }
+  },
+  "theory": {
+    "https://theorysyracuse.com/floor-plans#unit_803996": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_803996"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_803998": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_803998"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804004": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804004"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804006": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804006"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804008": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804008"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804010": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804010"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804012": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804012"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804014": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804014"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804016": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804016"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804018": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804018"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804022": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804022"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804026": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804026"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804030": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804030"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804032": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804032"
+    },
+    "https://theorysyracuse.com/floor-plans#unit_804034": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.theorysyracuse.com/floor-plans/#unit_804034"
+    }
+  },
+  "uarea": {
+    "https://universityarea.com/apartments/1011-east-adams-st-1st-floor-studio-with-cooktop": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/1011-east-adams-st-1st-floor-studio-with-cooktop/"
+    },
+    "https://universityarea.com/apartments/1011-east-adams-st-studios": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/1011-east-adams-st-studios/"
+    },
+    "https://universityarea.com/apartments/1011-east-adams-st-with-updated-kitchen": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/1011-east-adams-st-with-updated-kitchen/"
+    },
+    "https://universityarea.com/apartments/1011-east-adams-st-with-updated-kitchen-studio": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/1011-east-adams-st-with-updated-kitchen-studio/"
+    },
+    "https://universityarea.com/apartments/1202-harrison-st-apts-1-and-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/1202-harrison-st-apts-1-and-2/"
+    },
+    "https://universityarea.com/apartments/145-avondale-pl-apt-10": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/145-avondale-pl-apt-10/"
+    },
+    "https://universityarea.com/apartments/145-avondale-pl-apt-9b": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/145-avondale-pl-apt-9b/"
+    },
+    "https://universityarea.com/apartments/302-marshall-st": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/302-marshall-st/"
+    },
+    "https://universityarea.com/apartments/302-marshall-st-2-bedroom-spring-sublet": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/302-marshall-st-2-bedroom-spring-sublet/"
+    },
+    "https://universityarea.com/apartments/302-marshall-st-2nd-floor": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/302-marshall-st-2nd-floor/"
+    },
+    "https://universityarea.com/apartments/319-euclid-ave-apt-1e": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/319-euclid-ave-apt-1e/"
+    },
+    "https://universityarea.com/apartments/319-euclid-ave-apt-3w": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/319-euclid-ave-apt-3w/"
+    },
+    "https://universityarea.com/apartments/329-comstock-ave-3-badroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/329-comstock-ave-3-badroom/"
+    },
+    "https://universityarea.com/apartments/329-comstock-ave-3-bedroom-apartment-as-a-2-bedroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/329-comstock-ave-3-bedroom-apartment-as-a-2-bedroom/"
+    },
+    "https://universityarea.com/apartments/415-euclid-ave-apt-2n": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/415-euclid-ave-apt-2n/"
+    },
+    "https://universityarea.com/apartments/419-euclid-ave-6-bedroom-as-a-5-bedroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/419-euclid-ave-6-bedroom-as-a-5-bedroom/"
+    },
+    "https://universityarea.com/apartments/419-euclid-ave-6-bedroom-as-a-5-bedroom-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/419-euclid-ave-6-bedroom-as-a-5-bedroom-2/"
+    },
+    "https://universityarea.com/apartments/509-university-ave-studio": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/509-university-ave-studio/"
+    },
+    "https://universityarea.com/apartments/509-university-ave-studio-with-updated-kitchen": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/509-university-ave-studio-with-updated-kitchen/"
+    },
+    "https://universityarea.com/apartments/604-walnut-5-bedroom-as-a-4-bedroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-5-bedroom-as-a-4-bedroom/"
+    },
+    "https://universityarea.com/apartments/604-walnut-5-bedroom-as-a-5-bedroom-or-a-4-bedroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-5-bedroom-as-a-5-bedroom-or-a-4-bedroom/"
+    },
+    "https://universityarea.com/apartments/604-walnut-ave-apt-15": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-ave-apt-15/"
+    },
+    "https://universityarea.com/apartments/604-walnut-ave-apt-17": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-ave-apt-17/"
+    },
+    "https://universityarea.com/apartments/604-walnut-ave-apt-17-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-ave-apt-17-2/"
+    },
+    "https://universityarea.com/apartments/604-walnut-ave-apt-19": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-ave-apt-19/"
+    },
+    "https://universityarea.com/apartments/604-walnut-ave-apt-22": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/604-walnut-ave-apt-22/"
+    },
+    "https://universityarea.com/apartments/614-euclid-ave": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-euclid-ave/"
+    },
+    "https://universityarea.com/apartments/614-euclid-ave-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-euclid-ave-2/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-1-bedroom-4": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-1-bedroom-4/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-1-bedroom-in-a-2-bedroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-1-bedroom-in-a-2-bedroom/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-1st-floor-1-bedroom": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-1st-floor-1-bedroom/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-2-bedroom-10-month-lease": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-2-bedroom-10-month-lease/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-2-bedroom-3": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-2-bedroom-3/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-2-bedroom-unit-b": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-2-bedroom-unit-b/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-apt-206": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-apt-206/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-studio": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-studio/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-studio-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-studio-2/"
+    },
+    "https://universityarea.com/apartments/614-south-crouse-ave-studio-3": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/614-south-crouse-ave-studio-3/"
+    },
+    "https://universityarea.com/apartments/812-ostrom-ave-apt-2a": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/812-ostrom-ave-apt-2a/"
+    },
+    "https://universityarea.com/apartments/812-ostrom-ave-apt-2b": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/812-ostrom-ave-apt-2b/"
+    },
+    "https://universityarea.com/apartments/812-ostrom-ave-apt-3b": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/812-ostrom-ave-apt-3b/"
+    },
+    "https://universityarea.com/apartments/920-madison-st-apt-2": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/920-madison-st-apt-2/"
+    },
+    "https://universityarea.com/apartments/920-madison-st-apt-6": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/920-madison-st-apt-6/"
+    },
+    "https://universityarea.com/apartments/921-923-ackerman-ave": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/921-923-ackerman-ave/"
+    },
+    "https://universityarea.com/apartments/921-ackerman-ave": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://www.universityarea.com/apartments/921-ackerman-ave/"
+    }
+  },
+  "victory": {
+    "https://victoryatsyracuse.com/victory-at-castle-court-syracuse-student-housing-apartments": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://victoryatsyracuse.com/victory-at-castle-court-syracuse-student-housing-apartments/"
+    },
+    "https://victoryatsyracuse.com/victory-at-olympus-off-campus-syracuse-student-housing": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://victoryatsyracuse.com/victory-at-olympus-off-campus-syracuse-student-housing/"
+    },
+    "https://victoryatsyracuse.com/victory-at-thornden-syracuse-off-campus-student-housing": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://victoryatsyracuse.com/victory-at-thornden-syracuse-off-campus-student-housing/"
+    },
+    "https://victoryatsyracuse.com/victory-on-comstock-syracuse-off-campus-apartments": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://victoryatsyracuse.com/victory-on-comstock-syracuse-off-campus-apartments/"
+    },
+    "https://victoryatsyracuse.com/victory-on-the-hill-student-apartments-in-syracuse": {
+      "active": true,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "url": "https://victoryatsyracuse.com/victory-on-the-hill-student-apartments-in-syracuse/"
+    }
+  }
+}
