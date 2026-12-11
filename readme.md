@@ -1,4 +1,4 @@
-In a nutshell, this project is a one-stop-shop for the off campus housing market in the Syracuse University area. There are dozens of
+ In a nutshell, this project is a one-stop-shop for the off campus housing market in the Syracuse University area. There are dozens of
 leasing agencies and landlords by SU's campus. This app makes it easier to search for a house or apartment that suits your needs. The project is a true data pipeline. First, extract.py uses Playwright to extract the links to available properties in the Syracuse area. Then, cache.py caches the list, dedupes it, and prepares it to be transformed. In transform.py, I use my api key (located in the .env) to access the google geocode api in the cent api portal. This api converts addresses to coordinates so that each listing can be plotted on a map. Afterwards, details.py just adds info like # of bedrooms, # of bathrooms, and cost of rent so that dashboard.py provides a useful, interactive experience. 
 
 The easiest way to install and run this code is to clone the repo from my github (acgeller) and then run in order (1) extract.py -> (2) cache.py -> (3) load.py transform.py -> (4) clean.py -> (5) details.py -> (6) and, finally, dashboard.py. If you accidentially run something out of order, I put a try/except on dashboard.py that alerts the user what they must do to get the code functioning properly. 
@@ -6,3 +6,5 @@ The easiest way to install and run this code is to clone the repo from my github
 The data I used all comes from the leasing agency websites in the Syracuse area (University area, Rent from Ben, OPR, 505, Theory, Victory, & Campus West). All of the data is publicly accessible and was obtained through playwright web scraping. 
 
 AI use statement: I used AI on this project to help write some of the functions and the dashboard. Ultimately, the project idea and the format is entirely my own. I wanted the project to reflect what one of our IST 356 HWs would look like, because I thought that those were all great examples of a data pipeline. Initially, my VS Code-engrained Copilot didn't (and still doesn't) work, so I started the project writing all of my code from scratch (1st world problems, I know). Eventually, once I hit a wall I deferred to Claude to help me with the "transform_all" function in transform.py and the streamlit features in dashboard.py. 
+
+
