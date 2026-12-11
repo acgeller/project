@@ -8,3 +8,4 @@ The data I used all comes from the leasing agency websites in the Syracuse area 
 AI use statement: I used AI on this project to help write some of the functions and the dashboard. Ultimately, the project idea and the format is entirely my own. I wanted the project to reflect what one of our IST 356 HWs would look like, because I thought that those were all great examples of a data pipeline. Initially, my VS Code-engrained Copilot didn't (and still doesn't) work, so I started the project writing all of my code from scratch (1st world problems, I know). Eventually, once I hit a wall I deferred to Claude to help me with the "transform_all" function in transform.py and the streamlit features in dashboard.py. 
 
 
+NOTE: the reflection videos can be found in reflection.py in the "reflection" folder.
